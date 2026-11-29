@@ -48,6 +48,7 @@ Runtime guardrails, detection models and hosted platforms that inspect what goes
 - [Gitleaks](https://github.com/gitleaks/gitleaks) — Fast regex/entropy secret scanner for git repos, files and stdin. `OSS` `MIT`
 - [Piiranha](https://huggingface.co/iiiorg/piiranha-v1-detect-personal-information) — Token-classification model for detecting personal information across languages. `OSS`
 - [Presidio](https://github.com/data-privacy-stack/presidio) — Framework for detecting and anonymizing PII in text, images and structured data (originally Microsoft). `OSS` `MIT`
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) — Local production-hygiene gate with secret scanning, a destructive-command firewall and MCP verdicts for coding agents. `OSS` `ISC`
 - [Secrets Patterns DB](https://github.com/mazen160/secrets-patterns-db) — Open database of regex patterns for API keys, tokens and passwords. `OSS` `CC-BY-SA-4.0`
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) — Finds and verifies leaked credentials across git, cloud storage and more. `OSS` `AGPL-3.0`
 - [Amazon Comprehend](https://aws.amazon.com/comprehend/) — AWS NLP service with PII detection and redaction. `Commercial`
