@@ -20,6 +20,7 @@ Runtime guardrails, detection models and hosted platforms that inspect what goes
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) — NVIDIA toolkit for programmable rails (input, output, dialog, retrieval, execution) around LLM and agent apps. `OSS`
 - [OpenAI Guardrails (Python)](https://github.com/openai/openai-guardrails-python) — OpenAI library for configurable input/output checks wrapped around OpenAI client calls. `OSS` `MIT`
 - [Plexiglass](https://github.com/w4-advisory/plexiglass) — Toolkit for detecting and protecting against LLM vulnerabilities. `OSS` `Apache-2.0`
+- [Predict-then-Compile](https://github.com/sudheervallandas/predict-then-compile) — Deterministic policy compiler: a typed risk record for a proposed AI agent action plus a versioned YAML policy yields an intervention and the list of rules that fired. `OSS` `Apache-2.0`
 - [Rebuff](https://github.com/protectai/rebuff) — Multi-layer prompt injection detector (heuristics, LLM check, vector DB, canary tokens). `OSS` `Apache-2.0` `Archived`
 - [Superagent](https://github.com/superagent-ai/superagent) — Guardrails against prompt injection, data leaks and harmful outputs for AI apps. `OSS` `MIT`
 - [Vigil](https://github.com/deadbits/vigil-llm) — Scanner for prompt injection and jailbreak inputs using YARA, vector similarity and canaries. `OSS` `Apache-2.0`
