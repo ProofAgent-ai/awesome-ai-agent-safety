@@ -23,6 +23,7 @@ Runtime guardrails, detection models and hosted platforms that inspect what goes
 - [Rebuff](https://github.com/protectai/rebuff) — Multi-layer prompt injection detector (heuristics, LLM check, vector DB, canary tokens). `OSS` `Apache-2.0` `Archived`
 - [Superagent](https://github.com/superagent-ai/superagent) — Guardrails against prompt injection, data leaks and harmful outputs for AI apps. `OSS` `MIT`
 - [Vigil](https://github.com/deadbits/vigil-llm) — Scanner for prompt injection and jailbreak inputs using YARA, vector similarity and canaries. `OSS` `Apache-2.0`
+- [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) — Permission layer for browser-driving agents: rules and a cheap model check settle most steps; steps that pay, send, delete, upload or accept terms wait for one-click human approval. `OSS` `Unlicense`
 
 ## Detection models and classifiers
 
