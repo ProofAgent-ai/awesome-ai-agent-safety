@@ -65,6 +65,7 @@ Runtime guardrails, detection models and hosted platforms that inspect what goes
 - [CalypsoAI](https://www.calypsoai.com) — AI security platform with runtime defense and red teaming (part of F5). `Commercial`
 - [Cloudflare Firewall for AI](https://www.cloudflare.com/application-services/products/firewall-for-ai/) — WAF layer that detects prompt injection, PII and unsafe topics in LLM traffic. `Commercial`
 - [F5 AI Gateway](https://www.f5.com/products/ai-gateway) — Gateway that inspects and enforces policy on AI traffic. `Commercial`
+- [FinShield](https://github.com/finogeeks/finsafe) — Local Agent execution isolation and configurable pre-delivery PII inspection, with Windows AppContainer support and separate macOS/Linux CLI backends; the public repository contains releases and documentation for a proprietary engine. `Commercial` `Free tier`
 - [Google Cloud Model Armor](https://cloud.google.com/security/products/model-armor) — Screens prompts and responses for injection, jailbreaks, sensitive data and malicious URLs. `Commercial`
 - [HiddenLayer](https://www.hiddenlayer.com) — AI security platform including runtime detection for models and agents. `Commercial`
 - [Kong AI Gateway](https://www.kong.com/products/kong-ai-gateway) — API gateway with AI plugins for prompt guarding, PII sanitization and semantic filters. `Commercial`
