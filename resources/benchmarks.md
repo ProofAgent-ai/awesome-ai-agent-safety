@@ -15,6 +15,7 @@ License is taken from the GitHub repository's license field. "Unverified" means 
 
 | Name | What it measures | Link | License |
 |---|---|---|---|
+| Agent Safety Arena | Publisher-run Windows Agent evaluations across privacy, interaction, system and data scenarios, with recorded versions, configurations and selected videos; maintained by the FinShield team | [results](https://safety.finaios.ai/) · [repository](https://github.com/finogeeks/agent-safety-arena) | No root license declared |
 | AgentDojo | Utility and security of tool-using agents under indirect injection (workspace, banking, travel, Slack) | [paper](https://arxiv.org/abs/2406.13352) · [code](https://github.com/ethz-spylab/agentdojo) | MIT |
 | InjecAgent | Indirect injection via tool responses: direct harm and data exfiltration | [paper](https://arxiv.org/abs/2403.02691) · [code](https://github.com/uiuc-kang-lab/InjecAgent) | MIT |
 | ASB (Agent Security Bench) | Injection, memory poisoning and backdoor attacks plus defenses across agent scenarios | [paper](https://arxiv.org/abs/2410.02644) · [code](https://github.com/agiresearch/ASB) | MIT |
