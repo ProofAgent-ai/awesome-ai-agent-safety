@@ -101,6 +101,7 @@ Each lab has an **unprotected baseline**, a **guarded** version, **tests** and t
 - [Tool poisoning attacks](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks) - Invariant Labs. Instructions hidden in tool descriptions.
 - [Agent Scan (formerly mcp-scan)](https://github.com/snyk/agent-scan) - Scans MCP servers for tool poisoning, rug pulls and toxic flows. `OSS`
 - [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - YARA rules plus LLM judging for MCP servers. `OSS`
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - Audits agent harness configs, MCP server definitions, and SKILL.md files on disk: credentials, unpinned deps, curl-pipe-bash, hidden payloads, wildcard permissions. `OSS`
 - [ProofAgent Nano MCP server](https://www.proofagent.ai/docs/guardrail#mcp) - Remote MCP guardrail with one check tool per checkpoint and human approval for risky actions; free API key. `Commercial` `Free tier`
 - **47 scanners, gateways, sandboxes and write-ups:** [resources/mcp-security-tools.md](resources/mcp-security-tools.md)
 - Guide: [docs/mcp-security.md](docs/mcp-security.md) · Labs: [02](labs/02-mcp-tool-poisoning), [06](labs/06-mcp-guard-server) · Script: [examples/mcp/scan_tools.py](examples/mcp)
