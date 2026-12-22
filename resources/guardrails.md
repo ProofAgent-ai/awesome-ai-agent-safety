@@ -12,6 +12,7 @@ Runtime guardrails, detection models and hosted platforms that inspect what goes
 ## Open-source guardrail frameworks
 
 - [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) — Microsoft toolkit for agent policy enforcement, identity and execution sandboxing. `OSS` `MIT`
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) — Rust governance runtime with a reference smolagents adapter for pre-execution authorization of registered tools and signed evidence verification. `OSS` `AGPL-3.0`
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Python framework for validating LLM inputs and outputs with a hub of reusable validators. `OSS` `Apache-2.0`
 - [Invariant Guardrails](https://github.com/invariantlabs-ai/invariant) — Rule-based guardrails for agent traces and tool calls, by Invariant Labs (now part of Snyk). `OSS` `Apache-2.0`
 - [LangKit](https://github.com/whylabs/langkit) — Toolkit that extracts safety and quality signals (injection, toxicity, PII) from prompts and responses. `OSS` `Apache-2.0`
