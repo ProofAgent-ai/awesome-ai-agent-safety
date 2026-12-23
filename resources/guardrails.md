@@ -71,6 +71,7 @@ Runtime guardrails, detection models and hosted platforms that inspect what goes
 - [Lakera Guard](https://www.lakera.ai/lakera-guard) — API that screens LLM inputs and outputs for prompt injection, data leakage and harmful content. `Commercial` `Free tier`
 - [Lasso Security](https://www.lasso.security) — GenAI and agent security platform with runtime policies and MCP gateway. `Commercial`
 - [Noma Security](https://noma.security) — AI and agent security posture and runtime protection. `Commercial`
+- [Oversia](https://oversia.ai) — Human approval step for AI agents over MCP; payments, sign-ups and contracts over the user's limits wait for a yes. `Commercial` `Free tier`
 - [Palo Alto Networks Prisma AIRS](https://www.paloaltonetworks.com/prisma/prisma-ai-runtime-security) — AI runtime security for prompts, responses, models and agents. `Commercial`
 - [Pillar Security](https://www.pillar.security) — AI security platform with runtime guardrails and red teaming. `Commercial`
 - [Prompt Security](https://www.prompt.security) — Runtime protection for employee AI use and homegrown AI apps (part of SentinelOne). `Commercial`
