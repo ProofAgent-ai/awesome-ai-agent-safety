@@ -126,7 +126,7 @@ Each lab has an **unprotected baseline**, a **guarded** version, **tests** and t
 
 ## 6. Evaluation and red teaming
 
-**41 red-teaming and evaluation tools:** [resources/evaluation-tools.md](resources/evaluation-tools.md)
+**42 red-teaming and evaluation tools:** [resources/evaluation-tools.md](resources/evaluation-tools.md)
 
 - [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft's framework for orchestrated attacks and scoring. `OSS` `MIT`
 - [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner with a large probe library. `OSS` `Apache-2.0`
