@@ -34,6 +34,7 @@ Tools, harnesses and benchmarks for attacking and evaluating LLM applications an
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) — UK AISI framework for LLM and agent evaluations with sandboxed tool use. `OSS` `MIT`
 - [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) — Community collection of evals (including agentic and safety evals) for Inspect. `OSS` `MIT`
 - [Invariant Explorer](https://github.com/invariantlabs-ai/explorer) — Tool for inspecting and analyzing agent traces. `OSS` `Apache-2.0`
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) — Evaluates agent responses via a metered API and records signal coverage and the measurement version for each result. `OSS` `Apache-2.0`
 - [OpenAI Evals](https://github.com/openai/evals) — Framework and registry for evaluating LLMs and LLM systems. `OSS`
 - [Phoenix](https://github.com/Arize-ai/phoenix) — Arize AI observability and evaluation platform for LLM apps and agents. `OSS`
 - [TruLens](https://github.com/truera/trulens) — Evaluation and tracking for LLM experiments and agents. `OSS` `MIT`
