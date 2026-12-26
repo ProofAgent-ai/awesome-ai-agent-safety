@@ -24,6 +24,7 @@ Scanners, gateways, sandboxes, guidance and attack write-ups for securing Model 
 
 ## Gateways and proxies
 
+- [AgentGate](https://github.com/eypkrky/AgentGate) — Policy gateway that checks MCP tool calls before execution, can require human approval for sensitive actions, and logs each decision. `OSS` `MIT`
 - [agentgateway](https://github.com/agentgateway/agentgateway) — Proxy for agents and MCP servers with authn/authz and observability. `OSS` `Apache-2.0`
 - [ContextForge MCP Gateway](https://github.com/IBM/mcp-context-forge) — IBM gateway, registry and proxy for MCP, A2A and REST tools. `OSS` `Apache-2.0`
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) — Docker CLI plugin that runs MCP servers in containers behind a gateway. `OSS` `MIT`
