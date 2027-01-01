@@ -27,6 +27,7 @@ Scanners, gateways, sandboxes, guidance and attack write-ups for securing Model 
 - [agentgateway](https://github.com/agentgateway/agentgateway) — Proxy for agents and MCP servers with authn/authz and observability. `OSS` `Apache-2.0`
 - [ContextForge MCP Gateway](https://github.com/IBM/mcp-context-forge) — IBM gateway, registry and proxy for MCP, A2A and REST tools. `OSS` `Apache-2.0`
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) — Docker CLI plugin that runs MCP servers in containers behind a gateway. `OSS` `MIT`
+- [GUARDS.md](https://github.com/framerslab/guards.md) — Wraps local stdio MCP servers to check tool requests for restricted paths and redact secrets from responses. `OSS` `Apache-2.0`
 - [Invariant Gateway](https://github.com/invariantlabs-ai/invariant-gateway) — LLM and MCP proxy for observing agents and enforcing guardrails. `OSS` `Apache-2.0`
 - [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) — Plugin-based MCP gateway with security plugins (masking, scanning). `OSS` `MIT`
 - [MCP Defender](https://github.com/MCP-Defender/MCP-Defender) — Desktop app that scans and blocks malicious MCP traffic in AI apps. `OSS` `AGPL-3.0`
